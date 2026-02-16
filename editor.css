@@ -1,0 +1,19 @@
+/**
+ * Exzent Typewriter — Editor-only Styles
+ * Scoped to .exzent-typewriter inside .editor-styles-wrapper.
+ * WordPress wraps editorStyle in .editor-styles-wrapper automatically
+ * when loaded via block.json, so these won't bleed into the admin UI.
+ */
+
+.exzent-typewriter .exzent-typewriter__cursor {
+  display: inline;
+  font-weight: 100;
+  font-size: inherit;
+  line-height: inherit;
+  font-family: inherit;
+  margin-left: 1px;
+  user-select: none;
+  border-right: 2px solid currentColor;
+  padding-right: 2px;
+  animation: none;
+}

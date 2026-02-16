@@ -1,0 +1,51 @@
+/**
+ * Exzent Typewriter — Frontend Styles
+ * Strictly scoped to .exzent-typewriter. No global rules.
+ */
+
+/* Position the typewriter as an overlay when inside a flex/absolute parent (e.g. pinkfloyd hero) */
+.exzent-typewriter {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.exzent-typewriter .exzent-typewriter__cursor {
+  display: inline;
+  font-weight: 100;
+  font-size: inherit;
+  line-height: inherit;
+  font-family: inherit;
+  animation: exzent-blink 0.8s step-end infinite;
+  margin-left: 1px;
+  user-select: none;
+}
+
+@keyframes exzent-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .exzent-typewriter .exzent-typewriter__cursor {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* Screen reader text (scoped fallback) */
+.exzent-typewriter .screen-reader-text {
+  clip: rect(1px, 1px, 1px, 1px);
+  position: absolute;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  word-wrap: normal;
+}

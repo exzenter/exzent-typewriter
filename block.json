@@ -1,0 +1,104 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "exzent/typewriter",
+  "version": "1.0.0",
+  "title": "Typewriter",
+  "category": "text",
+  "icon": "edit",
+  "description": "Animated typewriter text with human-like typing effect.",
+  "keywords": ["animation", "typing", "text", "typewriter"],
+  "textdomain": "exzent-typewriter",
+  "editorScript": "file:./editor.js",
+  "script": "file:./typewriter.js",
+  "style": "file:./typewriter.css",
+  "editorStyle": "file:./editor.css",
+  "attributes": {
+    "staticText": {
+      "type": "string",
+      "default": "Wir brechen Licht."
+    },
+    "prefix": {
+      "type": "string",
+      "default": "Und "
+    },
+    "words": {
+      "type": "array",
+      "default": [
+        "Marken.",
+        "Erwartungen.",
+        "Grenzen.",
+        "Regeln.",
+        "Konventionen."
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "typeSpeed": {
+      "type": "number",
+      "default": 80
+    },
+    "deleteSpeed": {
+      "type": "number",
+      "default": 45
+    },
+    "pauseBetween": {
+      "type": "number",
+      "default": 2000
+    },
+    "humanize": {
+      "type": "boolean",
+      "default": true
+    },
+    "cursorChar": {
+      "type": "string",
+      "default": "|"
+    },
+    "showCursor": {
+      "type": "boolean",
+      "default": true
+    },
+    "startDelay": {
+      "type": "number",
+      "default": 1500
+    },
+    "tag": {
+      "type": "string",
+      "default": "p"
+    },
+    "justifyContent": {
+      "type": "string",
+      "default": "center"
+    },
+    "verticalAlign": {
+      "type": "string",
+      "default": "center"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": false,
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "fontFamily": true,
+      "fontWeight": true,
+      "fontStyle": true,
+      "textTransform": true,
+      "textDecoration": true,
+      "letterSpacing": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "__experimentalJustifyContent": true
+  },
+  "render": "file:./render.php"
+}
